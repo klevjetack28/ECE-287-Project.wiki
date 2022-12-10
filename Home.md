@@ -1,4 +1,4 @@
-# FPGA Left Right 2D Shooter
+![](https://camo.githubusercontent.com/f3e6b61b881419166e84427c0e4cc622acac6c192d530cb8983bb82e26fcf120/68747470733a2f2f692e696d6775722e636f6d2f6e63573874306f2e6a7067)# FPGA Left Right 2D Shooter
 By Lukas Tackett
 
 ## Low-Level Description
@@ -36,7 +36,7 @@ three_decimal_vals - This file turns the time number into a number that the seve
 three_decimal_vals_score - This file takes in the score input and turns it into something that the seven_segment.v file is able to output.
 
 ## Video and Images
-Diagram of controls on FPGA board - ![](https://drive.google.com/file/d/1361gLunj0NZ2eudrGZ5W5PP6o6m4lYLX/view?usp=share_link)
+Diagram of controls on FPGA board - ![](https://camo.githubusercontent.com/f3e6b61b881419166e84427c0e4cc622acac6c192d530cb8983bb82e26fcf120/68747470733a2f2f692e696d6775722e636f6d2f6e63573874306f2e6a7067)
 
 Video Demonstration - https://youtube.com/shorts/lGzgTI5ny3w?feature=share
 
