@@ -36,8 +36,10 @@ three_decimal_vals - This file turns the time number into a number that the seve
 three_decimal_vals_score - This file takes in the score input and turns it into something that the seven_segment.v file is able to output.
 
 ## Video and Images
-Diagram of controls on FPGA board - 
+Diagram of controls on FPGA board - <img width="410" alt="Labels" src="https://user-images.githubusercontent.com/112716986/206822990-d8c25c7d-b6ca-486b-aa85-6c509adaead8.png">
 Video Demonstration - https://youtube.com/shorts/lGzgTI5ny3w?feature=share
+
+
 
 
 
