@@ -21,29 +21,42 @@ Some things to take note of before you run the program is that it is not perfect
 
 ## Useful Controls
 SW[0] - This is the restart control. When running the program you want this to always be on high unless you want to reset the program. Then, switch in off and back on again to restart the program.
+
 KEY[0] - This is the start control. This is what you will press to start the game. When the program is launched you will be brought with a white screen. Press start and the game will start. Every time you die you will be brought back to the same white screen, and each time you will need to press start.
+
 KEY[2] - This is the control to move right in the game. Hold it down to move right and to stop moving right stop pressing the button.
+
 KEY[3] - This is the control to move left in the game. Hold it down to move left and to stop moving left stop pressing the button.
 
 ## Project Files
 vga_adapter - This is a file inside of my project file that contains all of the information on the VGA. This is what I instantiated into my top level module that takes in my x and y coordinates and outputs them onto the screen.
+
 projectVGA.v - This is my top level module that has almost my entire code inside. This contains my FSM that runs my program and has everything from a background to movement and collision.
+
 lfsr.v - This is to generate a random number for my first object.
+
 lfsr2.v - This is to generate a random number for my second object.
+
 lfsr3.v - This is to generate a random number for my third object.
+
 seven_segment.v - This is the file that displays the seven segment numbers for score and time.
+
 three_decimal_vals - This file turns the time number into a number that the seven_segment.v file is able to read and output.
+
 three_decimal_vals_score - This file takes in the score input and turns it into something that the seven_segment.v file is able to output.
 
 ## Video and Images
 Diagram of controls on FPGA board -
+
 <img width="410" alt="Labels" src="https://user-images.githubusercontent.com/112716986/206822990-d8c25c7d-b6ca-486b-aa85-6c509adaead8.png">
 
 Video Demonstration - https://youtube.com/shorts/lGzgTI5ny3w?feature=share
 
 ## Sources
 VGA module - Chris Lallo was the one who sourced and found the VGA module for me to use.
+
 Image Flickering - Jacob gardener gave me the code he used to stop my objects from flickering.
+
 https://youtu.be/PDgg1SN8g6s - This video helped me understand how to code movement for my game.
 
 
